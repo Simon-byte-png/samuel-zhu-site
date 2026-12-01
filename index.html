@@ -1,224 +1,110 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>朱兴宇 · Samuel Zhu</title>
-<meta name="description" content="朱兴宇（Samuel Zhu），浙江大学本科生。在 AI、审美与写作之间，寻找自己的判断力。" />
-<meta property="og:title" content="朱兴宇 · Samuel Zhu" />
-<meta property="og:description" content="在 AI、审美与写作之间，寻找自己的判断力。" />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="zh_CN" />
-<link rel="preconnect" href="/" />
-<link rel="icon" href="data:," />
-<link rel="stylesheet" href="./styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samuel Zhu | Research</title>
+  <meta name="description" content="Samuel Zhu (朱兴宇) is an undergraduate at Zhejiang University with research interests in embodied AI, memory, and long-horizon planning.">
+  <meta property="og:title" content="Samuel Zhu | Research">
+  <meta property="og:description" content="Research and notes on embodied AI, agent memory, and image evaluation by Samuel Zhu, an undergraduate at Zhejiang University.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://simon-byte-png.github.io/samuel-zhu-site/">
+  <meta property="og:image" content="https://simon-byte-png.github.io/samuel-zhu-site/assets/photos/samuel-zhu-seaside.jpg">
+  <link rel="canonical" href="https://simon-byte-png.github.io/samuel-zhu-site/">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="stylesheet" href="./research.css">
+  <script>
+    // Keep links to sections of the original homepage working after the move.
+    if (["#hero", "#photo-story", "#work", "#likes"].includes(window.location.hash)) {
+      window.location.replace("./personal.html" + window.location.hash);
+    }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- 顶部导航：单行、玻璃质感、跟随滚动 -->
-<header class="nav" id="nav">
-  <div class="nav__inner">
-    <a class="nav__brand" href="#top" aria-label="回到顶部">
-      <span class="nav__mark" aria-hidden="true"><i></i></span>
-      <span class="nav__name" data-content-key="navName">朱兴宇</span>
-    </a>
-    <nav class="nav__links" aria-label="主导航">
-      <a href="#about">关于</a>
-      <a href="#work">在做</a>
-      <a href="#likes">喜欢</a>
-      <a href="#contact" class="nav__cta">联系</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-
-  <!-- HERO：摄影胶片叙事 -->
-  <section class="hero photo-hero" id="hero" data-photo-stage>
-    <div class="photo-hero__backdrop" aria-hidden="true">
-      <img src="./assets/photos/hero-road.jpg" alt="" />
-      <span class="photo-hero__shade"></span>
-      <span class="grain"></span>
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="site-name" href="./">Samuel Zhu</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="hero__inner photo-hero__inner">
-      <p class="hero__eyebrow reveal" data-reveal data-content-key="heroEyebrow">Samuel Zhu · Zhejiang University · Photography</p>
-      <h1 class="hero__title photo-hero__title">
-        <span class="line"><span class="line__i" data-content-key="heroTitleLine1">站在路中间，</span></span>
-        <span class="line"><span class="line__i" data-content-key="heroTitleLine2">把世界重新对焦。</span></span>
-      </h1>
-      <p class="hero__lede reveal" data-reveal data-content-key="heroLede">我做研究，也写作，也做产品。摄影提醒我：判断力不是抽象的东西，<br />
-        它来自你一次次停下来，看清眼前的光。</p>
-      <div class="hero__actions reveal" data-reveal>
-        <a class="btn btn--primary magnetic" href="#photo-story" data-content-key="heroPrimaryButton">进入胶片</a>
-        <a class="btn btn--ghost" href="#work" data-content-key="heroSecondaryButton">看我在做什么</a>
-      </div>
-      <div class="hero__meta reveal" data-reveal aria-label="个人方向">
-        <span><b>01</b> FIELD NOTES</span>
-        <span>AI / DESIGN / WRITING</span>
-        <span>杭州 · 2026</span>
-      </div>
-    </div>
+  <main id="main" class="page">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div>
+        <h1 id="name">Samuel Zhu <span lang="zh-Hans">朱兴宇</span></h1>
+        <p class="affiliation">Undergraduate at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a></p>
 
-    <div class="hero__hint" aria-hidden="true"><span></span><small>向下探索</small></div>
-  </section>
-
-  <!-- 摄影叙事：滚动胶片 -->
-  <section class="photo-story" id="photo-story" data-photo-stage>
-    <div class="photo-story__sticky">
-      <div class="photo-story__copy">
-        <p class="photo-story__label" data-content-key="photoLabel">Through my lens</p>
-        <h2 data-content-key="photoTitle">不是相册，是我看世界的方式。</h2>
-        <p data-content-key="photoBody">花、湖、建筑、夜船和山海，被放进同一卷胶片里。<br />
-          它们不解释我是谁，但会暴露我在意什么：光线、秩序、远方，以及一个人和世界之间的距离。</p>
-      </div>
-
-      <div class="film-ribbon film-ribbon--story" data-film-ribbon>
-        <figure class="film-frame">
-          <img src="./assets/photos/hero-road.jpg" alt="一个人站在路中间" />
-        </figure>
-        <figure class="film-frame">
-          <img src="./assets/photos/flowers.jpg" alt="阳光下的花丛" />
-        </figure>
-        <figure class="film-frame film-frame--tall">
-          <img src="./assets/photos/lake-vertical.jpg" alt="湖水、树和岸边草地" />
-        </figure>
-        <figure class="film-frame film-frame--tall">
-          <img src="./assets/photos/architecture.jpg" alt="建筑立面和天空" />
-        </figure>
-        <figure class="film-frame film-frame--tall">
-          <img src="./assets/photos/round-window.jpg" alt="从圆窗看向城市和公园" />
-        </figure>
-        <figure class="film-frame film-frame--tall">
-          <img src="./assets/photos/lights.jpg" alt="黑暗空间里的圆形灯光" />
-        </figure>
-        <figure class="film-frame">
-          <img src="./assets/photos/night-ship.jpg" alt="夜色里的船" />
-        </figure>
-        <figure class="film-frame">
-          <img src="./assets/photos/city-hill.jpg" alt="山上俯瞰城市" />
-        </figure>
-        <figure class="film-frame">
-          <img src="./assets/photos/sea-mountain.jpg" alt="海面、船和远山" />
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- 关于：我是谁 -->
-  <section class="section about" id="about">
-    <div class="wrap about__grid">
-      <div class="about__label reveal" data-reveal data-content-key="aboutLabel">我是谁</div>
-      <div class="about__body">
-        <p class="lead reveal" data-reveal data-content-key="aboutLead">我是朱兴宇，浙江大学的本科生，正从农业工程转向工业设计。</p>
-        <p class="reveal" data-reveal data-content-key="aboutBody1">比起追逐某一门具体技术，我更在意判断力：什么问题值得做，什么系统值得搭，什么审美值得坚持下去。在一个模型每天都在变强的时代，我相信真正稀缺的，是把一个模糊的想法，变成一件清晰东西的能力。</p>
-        <p class="reveal" data-reveal data-content-key="aboutBody2">我做研究，也做内容，也做产品。它们看起来很散，但底层是同一件事：在噪声里，保持自己的品味和真实感。</p>
-        <ul class="facts reveal" data-reveal>
-          <li><span class="facts__k" data-content-key="fact1Key">现在</span><span class="facts__v" data-content-key="fact1Value">浙大 2025 级本科在读</span></li>
-          <li><span class="facts__k" data-content-key="fact2Key">方向</span><span class="facts__v" data-content-key="fact2Value">AI 评测 / 生成式 AI / 内容与产品</span></li>
-          <li><span class="facts__k" data-content-key="fact3Key">在意</span><span class="facts__v" data-content-key="fact3Value">Taste、系统设计、长期主义</span></li>
+        <p>I study Intelligent Engineering and Creative Design. I’m interested in embodied AI, particularly how agents use memory to plan in changing environments.</p>
+        <ul class="profile-links" aria-label="Contact and profiles">
+          <li><a href="mailto:369852zxy@gmail.com">Email</a></li>
+          <li><a href="https://github.com/Simon-byte-png">GitHub</a></li>
         </ul>
       </div>
-    </div>
-  </section>
 
-  <!-- 在做的事：粘性堆叠卡片 -->
-  <section class="section work" id="work">
-    <div class="wrap">
-      <h2 class="section__title reveal" data-reveal data-content-key="workTitle">我在做的三件事</h2>
-      <p class="section__sub reveal" data-reveal data-content-key="workSub">不是一份简历，是三条我真正投入时间的线索。</p>
-    </div>
+      <figure class="intro-photo">
+        <img src="./assets/photos/samuel-zhu-seaside.jpg" width="460" height="460" alt="Samuel Zhu by the sea">
+        <figcaption><a href="./personal.html">Photography &amp; personal site</a></figcaption>
+      </figure>
+    </section>
 
-    <div class="stack">
-      <article class="stack__card card--research">
-        <div class="stack__index">01</div>
-        <div class="stack__content">
-          <h3 data-content-key="work1Title">研究 · 让机器学会衡量「好」</h3>
-          <p data-content-key="work1Body">在浙大 IDEA-Lab 和西湖大学 AGI Lab，我在做生成式 AI 的评测与理解：从商品图里文字的准确性，到多物体场景的 3D 生成。我想弄清楚，机器到底要怎么判断什么是「对的」，什么是「好的」。</p>
-        </div>
-      </article>
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research experience</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="entry-meta"><span>Zhejiang University</span><span>Simulation study</span></p>
+          <div>
+            <h3>Memory in robot planning</h3>
+            <p>I explored when a robot should rely on an earlier observation and when it should take another look.</p>
+          </div>
+        </article>
 
-      <article class="stack__card card--content">
-        <div class="stack__index">02</div>
-        <div class="stack__content">
-          <h3 data-content-key="work2Title">表达 · 把复杂的事讲清楚</h3>
-          <p data-content-key="work2Body">我发起并主理播客《求是 56 赫兹》，采访来自网安、能源、AI、心理等不同学科的老师与校友；也在公众号「小通的书房」持续写作，写过一篇十万加。我喜欢把复杂的科研和成长议题，拆成别人真的能听懂的结构。</p>
-        </div>
-      </article>
+        <article class="entry">
+          <p class="entry-meta"><span>Zhejiang University</span><span>IDEA-Lab</span></p>
+          <div>
+            <h3>Evaluating generated product images</h3>
+            <p>I built a tool the lab used to check whether generated product images contained the requested wording.</p>
+          </div>
+        </article>
 
-      <article class="stack__card card--product">
-        <div class="stack__index">03</div>
-        <div class="stack__content">
-          <h3 data-content-key="work3Title">产品 · 从念头到能跑的原型</h3>
-          <p data-content-key="work3Body">我带队做过 AI 情感陪伴方向的黑客松原型，一个下午做出第一版 demo；也在推进学习类 agent 的功能落地，还在宠物硬件创业里跑过供应链和竞品分析。我习惯把一个念头，尽快变成一个能用的东西。</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- 喜欢什么：横向滚动条 -->
-  <section class="section likes" id="likes">
-    <div class="wrap">
-      <h2 class="section__title reveal" data-reveal data-content-key="likesTitle">我喜欢的东西</h2>
-      <p class="section__sub reveal" data-reveal data-content-key="likesSub">它们塑造了我看世界的方式。</p>
-    </div>
-    <div class="rail" id="rail" role="list">
-      <article class="tile" role="listitem">
-        <span class="tile__no" data-content-key="like1Label">读书</span>
-        <h3 data-content-key="like1Title">像查理芒格一样，广泛地读</h3>
-        <p data-content-key="like1Body">《穷查理宝典》放在手边反复读。多学科的思维模型，比单一答案更让我安心。</p>
-      </article>
-      <article class="tile" role="listitem">
-        <span class="tile__no" data-content-key="like2Label">跑步</span>
-        <h3 data-content-key="like2Title">像村上春树一样，长期地跑</h3>
-        <p data-content-key="like2Body">《当我谈跑步时，我谈些什么》。跑步教我的不是速度，是把一件事重复很久的耐心。</p>
-      </article>
-      <article class="tile" role="listitem">
-        <span class="tile__no" data-content-key="like3Label">写作</span>
-        <h3 data-content-key="like3Title">写下来，才算真的想清楚</h3>
-        <p data-content-key="like3Body">写作是我最诚实的思考方式。判断读者是否理解，也是在逼自己把话说明白。</p>
-      </article>
-      <article class="tile" role="listitem">
-        <span class="tile__no" data-content-key="like4Label">工具</span>
-        <h3 data-content-key="like4Title">把 AI 当成第二个大脑</h3>
-        <p data-content-key="like4Body">高强度用 Claude Code、Codex 这些工具，不是为了偷懒，是为了把手伸到更远的地方。</p>
-      </article>
-      <article class="tile" role="listitem">
-        <span class="tile__no" data-content-key="like5Label">审美</span>
-        <h3 data-content-key="like5Title">Taste，是这个时代的护城河</h3>
-        <p data-content-key="like5Body">当生成越来越便宜，能分辨什么是好的、并坚持它，反而变得越来越贵。</p>
-      </article>
-    </div>
-    <p class="rail__hint only-desktop" aria-hidden="true">横向拖动或滚动 →</p>
-  </section>
-
-  <!-- 联系 -->
-  <section class="section contact" id="contact">
-    <div class="wrap contact__wrap">
-      <h2 class="contact__title reveal" data-reveal data-content-key="contactTitle">如果你也在想类似的问题，<br />
-我们聊聊。</h2>
-      <div class="contact__grid reveal" data-reveal>
-        <a class="contact__item" href="mailto:369852zxy@gmail.com">
-          <span class="contact__k">邮箱</span>
-          <span class="contact__v">369852zxy@gmail.com</span>
-        </a>
-        <a class="contact__item" href="https://github.com/Simon-byte-png" target="_blank" rel="noopener noreferrer">
-          <span class="contact__k">GitHub</span>
-          <span class="contact__v">Simon-byte-png</span>
-        </a>
+        <article class="entry">
+          <p class="entry-meta"><span>Westlake University</span><span>AGI Lab</span></p>
+          <div>
+            <h3>3D scene memory</h3>
+            <p>I worked on a partial reproduction of 3D-Mem, a method for answering questions about places an agent has explored.</p>
+            <p class="entry-links"><a href="https://umass-embodied-agi.github.io/3D-Mem/">Original 3D-Mem project</a></p>
+          </div>
+        </article>
       </div>
+    </section>
+
+    <section class="section" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Research notes</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="entry-meta"><span>Literature review</span></p>
+          <div>
+            <h3>Task state in long-horizon agents</h3>
+            <p>My review looks at how language model agents keep task information up to date and how researchers trace failures back to earlier decisions.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="page footer-inner">
+      <div>
+        <h2>Contact</h2>
+        <a href="mailto:369852zxy@gmail.com">369852zxy@gmail.com</a>
+      </div>
+      <a href="./personal.html">Personal Site <span lang="zh-Hans">旧站</span></a>
     </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <span class="footer__name" data-content-key="footerName">朱兴宇 · Samuel Zhu</span>
-    <span class="footer__note" data-content-key="footerNote">在 AI、审美与写作之间，寻找自己的判断力。</span>
-  </div>
-</footer>
-
-<script src="./script.js" defer></script>
+  </footer>
 </body>
 </html>

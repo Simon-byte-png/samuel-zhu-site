@@ -1,5 +1,8 @@
-# Samuel Zhu Personal Site
+# Samuel Zhu Research Homepage
 
-Static personal website for Samuel Zhu.
+A static research homepage hosted on GitHub Pages.
 
-Deploy target: GitHub Pages.
+- `index.html` and `research.css` contain the research homepage.
+- `personal.html`, `styles.css`, and `script.js` contain the original personal site and photography.
+
+Preview locally with `python3 -m http.server 8000`. GitHub Pages publishes the root of `main`.
