@@ -1,99 +1,372 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Samuel Zhu | Research</title>
-  <meta name="description" content="Samuel Zhu (朱兴宇) is an undergraduate at Zhejiang University with research interests in embodied AI, memory, and long-horizon planning.">
-  <meta property="og:title" content="Samuel Zhu | Research">
-  <meta property="og:description" content="Research and notes on embodied AI, agent memory, and image evaluation by Samuel Zhu, an undergraduate at Zhejiang University.">
-  <meta property="og:type" content="website">
+  <script>
+    (function () {
+      document.documentElement.classList.remove('no-js');
+      try {
+        var saved = localStorage.getItem('site-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <title>Xingyu Zhu</title>
+  <meta name="description" content="Xingyu Zhu (朱兴宇) — Undergraduate in the College of Artificial Intelligence at Zhejiang University. Research in embodied AI, robot learning, and autonomous self-improving agents.">
+  <meta name="author" content="Xingyu Zhu">
+  <meta property="og:title" content="Xingyu Zhu">
+  <meta property="og:description" content="Undergraduate in the College of Artificial Intelligence at Zhejiang University. Research in embodied AI, robot learning, and self-improving agents.">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://simon-byte-png.github.io/samuel-zhu-site/">
+  <meta property="og:site_name" content="Xingyu Zhu">
   <meta property="og:image" content="https://simon-byte-png.github.io/samuel-zhu-site/assets/photos/samuel-zhu-seaside.jpg">
+  <meta property="og:image:width" content="460">
+  <meta property="og:image:height" content="460">
+  <meta property="og:image:alt" content="Portrait of Xingyu Zhu by the sea">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Xingyu Zhu">
+  <meta name="twitter:description" content="Undergraduate in the College of Artificial Intelligence at Zhejiang University. Research in embodied AI, robot learning, and self-improving agents.">
+  <meta name="twitter:image" content="https://simon-byte-png.github.io/samuel-zhu-site/assets/photos/samuel-zhu-seaside.jpg">
   <link rel="canonical" href="https://simon-byte-png.github.io/samuel-zhu-site/">
-  <meta name="theme-color" content="#f9fafb">
+  <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11110f" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23faf8f4'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23e6e1d7' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='26' letter-spacing='-1' fill='%2316150f'%3EXZ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./research.css">
+  <script src="./research.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="page header-inner">
-      <a class="site-name" href="./">Samuel Zhu</a>
-      <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#notes">Notes</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <header class="topbar" data-topbar>
+    <div class="topbar-inner wrap">
+      <a class="topbar-name" href="#about">Xingyu Zhu</a>
+      <div class="topbar-right">
+        <nav class="topbar-nav" aria-label="Sections">
+          <a href="#research">Research</a>
+          <a href="#notes">Notes</a>
+          <a href="#projects">Projects</a>
+          <a href="#misc">Misc</a>
+        </nav>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="main" class="page">
-    <section class="intro" id="about" aria-labelledby="name">
-      <div>
-        <h1 id="name">Samuel Zhu <span lang="zh-Hans">朱兴宇</span></h1>
-        <p class="affiliation">Undergraduate at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a></p>
+  <main id="main">
+    <section class="hero wrap" id="about" aria-labelledby="name">
+      <div class="hero-text">
+        <h1 class="hero-name" id="name">
+          <span>Xingyu Zhu</span>
+          <span class="hero-name-cn" lang="zh-Hans">朱兴宇</span>
+        </h1>
 
-        <p>I study Intelligent Engineering and Creative Design. I’m interested in embodied AI, particularly how agents use memory to plan in changing environments.</p>
-        <ul class="profile-links" aria-label="Contact and profiles">
+        <p class="hero-affiliation">
+          Undergraduate (2025–2029),
+          <a href="https://ai.zju.edu.cn/" target="_blank" rel="noopener noreferrer">College of Artificial Intelligence</a>,
+          <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener noreferrer">Zhejiang University</a>
+        </p>
+
+        <div class="hero-bio">
+          <p>
+            I am a second-year undergraduate in the <a href="https://ai.zju.edu.cn/" target="_blank" rel="noopener noreferrer">College of Artificial Intelligence</a> at <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener noreferrer">Zhejiang University</a> (expected graduation 2029), majoring in Intelligent Engineering and Creative Design.
+          </p>
+          <p>
+            Currently, I conduct undergraduate research on embodied state memory and robot failure recovery at Zhejiang University’s State Key Lab of CAD&amp;CG with <a href="https://stan-haochen.github.io/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>, and remote research on recursive self-improvement at William &amp; Mary’s <a href="https://haipeng-chen.github.io/#group" target="_blank" rel="noopener noreferrer">D3i Lab</a> with <a href="https://haipeng-chen.github.io/" target="_blank" rel="noopener noreferrer">Prof. Haipeng Chen</a>. Previously, I worked on automated text-accuracy evaluation for AI-generated commercial imagery with <a href="https://person.zju.edu.cn/ywt" target="_blank" rel="noopener noreferrer">Prof. Weitao You</a> at the Zhejiang University–Alibaba IDEA-Lab, and contributed to 3D scene memory engineering and agent-state literature synthesis at Westlake University’s <a href="https://github.com/Westlake-AGI-Lab" target="_blank" rel="noopener noreferrer">AGI Lab</a>.
+          </p>
+        </div>
+
+        <ul class="hero-links" aria-label="Contact and profiles">
           <li><a href="mailto:369852zxy@gmail.com">Email</a></li>
-          <li><a href="https://github.com/Simon-byte-png">GitHub</a></li>
+          <li><a href="https://github.com/Simon-byte-png" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/samuel-xingyu-zhu/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://x.com/SeaMoonWitness" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://simon-byte-png.github.io/samuel-notes/" target="_blank" rel="noopener noreferrer">Notes</a></li>
         </ul>
       </div>
 
-      <figure class="intro-photo">
-        <img src="./assets/photos/samuel-zhu-seaside.jpg" width="460" height="460" alt="Samuel Zhu by the sea">
+      <figure class="hero-portrait">
+        <img
+          src="./assets/photos/samuel-zhu-seaside.jpg"
+          width="460"
+          height="460"
+          alt="Portrait of Xingyu Zhu by the sea"
+          decoding="async"
+          fetchpriority="high"
+        >
       </figure>
     </section>
 
-    <section class="section" id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Research experience</h2>
-      <div class="entries">
-        <article class="entry">
-          <p class="entry-meta"><span>Zhejiang University</span><span>Simulation study</span></p>
-          <div>
-            <h3>Memory in robot planning</h3>
-            <p>I explored when a robot should rely on an earlier observation and when it should take another look.</p>
-          </div>
-        </article>
+    <section class="section wrap" id="interests" aria-labelledby="interests-title">
+      <div class="section-label">
+        <h2 id="interests-title">Research Interests</h2>
+      </div>
+      <div class="section-body">
+        <p class="lead">
+          I study how agents maintain reliable internal state and improve their own behavior over long horizons, both in physical environments and in open-ended software or research loops. My work centers on two directions:
+        </p>
+        <ul class="interest-list">
+          <li>
+            <strong>Embodied AI &amp; Robot Learning</strong>: Robot state memory freshness under partial observability, active re-observation and failure recovery in long-horizon manipulation, and robot in-context learning with vision-language-action (VLA) policies.
+          </li>
+          <li>
+            <strong>Autonomous &amp; Self-Improving Agents</strong>: Recursive self-improvement (RSI) under realistic compute and verification constraints, within-task runtime state management, and persistent long-horizon agents.
+          </li>
+        </ul>
+        <p class="interest-closing">
+          My earlier work on verifiable evaluation for generated commercial imagery shapes how I approach both areas—prioritizing concrete failure modes, reproducible benchmarks, and clear empirical boundaries.
+        </p>
+      </div>
+    </section>
 
-        <article class="entry">
-          <p class="entry-meta"><span>Zhejiang University</span><span>IDEA-Lab</span></p>
-          <div>
-            <h3>Evaluating generated product images</h3>
-            <p>I built a tool the lab used to check whether generated product images contained the requested wording.</p>
-          </div>
-        </article>
+    <section class="section wrap" id="research" aria-labelledby="research-title">
+      <div class="section-label">
+        <h2 id="research-title">Research Experience</h2>
+      </div>
+      <div class="section-body">
+        <div class="entry-list">
+          <article class="entry">
+            <header class="entry-head">
+              <h3 class="entry-org">State Key Lab of CAD&amp;CG, Zhejiang University</h3>
+              <p class="entry-meta">
+                <span>Undergraduate Researcher</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-detail">
+                  <span>Advisor: <a href="https://stan-haochen.github.io/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a></span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <time class="meta-date">Sep 2026 – Present</time>
+                </span>
+              </p>
+            </header>
+            <p class="entry-topic">Robot State Memory Freshness and Active Recovery under Partial Observability</p>
+            <p class="entry-desc">
+              I study long-horizon planning and failure recovery in embodied AI under partial observability, focusing on how a robot maintains trustworthy state memory when previously observed objects may have moved or become occluded. Specifically, I investigate memory-confidence estimation conditioned on elapsed time since the last observation and the duration of intervening actions, guiding when a robot should trust stored state, re-observe actively, or adapt its execution during recovery. Alongside literature analysis, I run controlled manipulation simulation diagnostics and local scene-reconstruction probes to separate stale-belief perception errors from geometric obstruction and grasp-execution failures, using these breakdowns to formulate testable recovery methods.
+            </p>
+          </article>
 
-        <article class="entry">
-          <p class="entry-meta"><span>Westlake University</span><span>AGI Lab</span></p>
-          <div>
-            <h3>3D scene memory</h3>
-            <p>I worked on a partial reproduction of 3D-Mem, a method for answering questions about places an agent has explored.</p>
-            <p class="entry-links"><a href="https://umass-embodied-agi.github.io/3D-Mem/">Original 3D-Mem project</a></p>
-          </div>
+          <article class="entry">
+            <header class="entry-head">
+              <h3 class="entry-org">Data-Driven Decision Intelligence (D3i) Lab, William &amp; Mary</h3>
+              <p class="entry-meta">
+                <span>Remote Research Assistant</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-detail">
+                  <span>Advisor: <a href="https://haipeng-chen.github.io/" target="_blank" rel="noopener noreferrer">Prof. Haipeng Chen</a></span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <time class="meta-date">Nov 2026 – Present</time>
+                </span>
+              </p>
+            </header>
+            <p class="entry-topic">Recursive Self-Improvement: Empirical Boundaries and Compute-Constrained Mechanisms</p>
+            <p class="entry-desc">
+              I conduct literature synthesis and early-stage problem formulation on recursive self-improvement (RSI) for group discussions. I have analyzed academic self-modifying agent lineages (Gödel Machine, Darwin Gödel Machine, Hyperagents) alongside industrial automated R&amp;D and evolutionary systems (OpenAI R&amp;D delegation studies, DeepMind’s AlphaEvolve, Anthropic’s Automated Alignment Researchers, and recent memory-based RSI works), examining the empirical boundary between first-order task optimization and genuine second-order improvement under matched budgets—including delegation selection bias, Amdahl bottlenecks from local-kernel speedups, reward hacking under weak verifiers, and cross-model negative transfer. Building on this audit, I am studying compute-constrained, frozen-backbone self-improvement, focusing on how offline replay of discovery trajectories and selective structured memory can support continual agent-harness evolution without context bloat or cross-task forgetting.
+            </p>
+          </article>
+
+          <article class="entry">
+            <header class="entry-head">
+              <h3 class="entry-org">Zhejiang University–Alibaba IDEA-Lab</h3>
+              <p class="entry-meta">
+                <span>Undergraduate Researcher</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-detail">
+                  <span>Advisor: <a href="https://person.zju.edu.cn/ywt" target="_blank" rel="noopener noreferrer">Prof. Weitao You</a></span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <time class="meta-date">Mar – Sep 2026</time>
+                </span>
+              </p>
+            </header>
+            <p class="entry-topic">Commercial Image-Generation Benchmark and OCR Text Accuracy Evaluator</p>
+            <p class="entry-desc">
+              Contributed to an evaluation benchmark comparing image quality and API cost across commercial image-generation services for Taobao and Tmall merchant product posters, where text defects—omitted characters, misspellings, or broken reading order—often render visually appealing images unusable. Independently designed and implemented a deterministic OCR-based text evaluator that parses expected target strings from generation prompts, builds multi-granularity OCR candidates across wrapped horizontal lines, vertical columns, and CJK spacing variations, and computes optimal one-to-one alignment via the Hungarian algorithm. Across six iterations, I refined the metric from early heuristic matching and ANLS baselines into a weighted character-edit cost formulation (penalizing missing characters at 1.30, substitutions at 1.00, and insertions at 0.80), validated it on controlled text-corruption stress tests, and integrated it into the lab’s formal benchmarking pipeline.
+            </p>
+          </article>
+
+          <article class="entry entry--compact">
+            <header class="entry-head">
+              <h3 class="entry-org">ACES Lab, Cho Chun Shik Graduate School of Mobility, KAIST</h3>
+              <p class="entry-meta">
+                <span>Remote Research Member</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-detail">
+                  <span>Advisor: <a href="https://huangheye.github.io/" target="_blank" rel="noopener noreferrer">Prof. Heye Huang</a></span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <time class="meta-date">Nov 2026 – Present</time>
+                </span>
+              </p>
+            </header>
+            <p class="entry-topic">In-Context Learning and Vision-Language-Action Models for Robotics</p>
+            <p class="entry-desc">
+              Remote research member at <a href="https://aces-kaist.github.io/" target="_blank" rel="noopener noreferrer">ACES Lab</a> (<a href="https://mo.kaist.ac.kr/en/" target="_blank" rel="noopener noreferrer">Cho Chun Shik Graduate School of Mobility</a>) exploring in-context learning and vision-language-action (VLA) models for robotic manipulation. Currently reviewing literature on demonstration-conditioned robot policies and running early experiments with open-source VLA baselines.
+            </p>
+          </article>
+
+          <article class="entry entry--compact">
+            <header class="entry-head">
+              <h3 class="entry-org">Artificial General Intelligence (AGI) Lab, Westlake University</h3>
+              <p class="entry-meta entry-meta--pair">
+                <span>Research Member</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <time class="meta-date">May – Aug 2026</time>
+              </p>
+            </header>
+            <p class="entry-topic">3D Scene Memory Engineering and Long-Horizon Agent State Review</p>
+            <p class="entry-desc">
+              Contributed to remote environment setup, debugging, and a partial engineering reproduction of <a href="https://umass-embodied-agi.github.io/3D-Mem/" target="_blank" rel="noopener noreferrer">3D-Mem</a> (Habitat-Sim and vision-model interfaces) at the <a href="https://github.com/Westlake-AGI-Lab" target="_blank" rel="noopener noreferrer">AGI Lab</a>, alongside exploratory reading in multi-object 3D scene understanding. Later in the stint, shifted toward long-horizon LLM agents, contributing to a focused literature review on within-task runtime task state management.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="notes" aria-labelledby="notes-title">
+      <div class="section-label">
+        <h2 id="notes-title">Research Notes</h2>
+      </div>
+      <div class="section-body">
+        <article class="entry note-entry">
+          <header class="entry-head">
+            <h3 class="entry-org">Runtime Task State in Long-Horizon LLM Agents</h3>
+            <p class="entry-meta">
+              <span>Literature Review &amp; Technical Note</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="meta-detail">
+                <time class="meta-date">Summer 2026</time>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Westlake University AGI Lab</span>
+              </span>
+            </p>
+          </header>
+          <p class="entry-desc">
+            A focused synthesis examining how long-horizon LLM agents maintain within-task state—goals, constraints, progress, environment facts, artifacts, and action outcomes—across extended execution. Organizes prior work across four state carriers (growing trajectories, compressed text, external structured stores, and latent representations) and two control mechanisms, mapping method claims to benchmark evaluator evidence to surface open gaps in stale-fact invalidation, first-error localization, independent completion verification, and external side-effect handling.
+          </p>
         </article>
       </div>
     </section>
 
-    <section class="section" id="notes" aria-labelledby="notes-title">
-      <h2 id="notes-title">Research notes</h2>
-      <div class="entries">
-        <article class="entry">
-          <p class="entry-meta"><span>Literature review</span></p>
-          <div>
-            <h3>Task state in long-horizon agents</h3>
-            <p>My review looks at how language model agents keep task information up to date and how researchers trace failures back to earlier decisions.</p>
-          </div>
-        </article>
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-label">
+        <h2 id="projects-title">Selected Projects</h2>
+      </div>
+      <div class="section-body">
+        <div class="project-list">
+          <article class="project">
+            <h3 class="project-title">
+              ProvSci <span class="project-subtitle">— Auditable Scientific-Data Extraction Agent</span>
+            </h3>
+            <p class="project-meta">
+              <span class="project-links">
+                <a href="https://github.com/Simon-byte-png/ProvSci" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="project-stack">Python (stdlib only) · MIT License</span>
+            </p>
+            <p class="project-desc">
+              A zero-dependency Python agent and local review workbench for extracting quantitative results (measurements, error bars, and experimental relations) from scientific papers across JATS/XML, HTML, CSV, JSON, XLSX, and PDF inputs. Each candidate record is bound to fine-grained source locators and a whitelist acquisition path, then deterministically replayed after clearing the answer; only samples passing verification and license checks enter the Gold split, while optional LLM backends may draft explanations without altering verified values or verifier outcomes.
+            </p>
+          </article>
+
+          <article class="project">
+            <h3 class="project-title">
+              Vellum <span class="project-subtitle">— Verifiable Literature Triage &amp; Reading Workbench</span>
+            </h3>
+            <p class="project-meta">
+              <span class="project-links">
+                <a href="https://vellum.samuelzhu.xyz/" target="_blank" rel="noopener noreferrer">Live Site</a>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <a href="https://vellum-app.samuelzhu.xyz/" target="_blank" rel="noopener noreferrer">Web App</a>
+              </span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="project-stack">Node.js, PostgreSQL, Vanilla JS</span>
+            </p>
+            <p class="project-desc">
+              An end-to-end research paper screening and close-reading workbench built to cut preprint noise when entering a new CS/AI area. Instead of citing from model memory, Vellum queries OpenReview (accepted main tracks), 22 OpenAlex top CS/AI venues, and recent arXiv, narrows ambiguous queries via multi-turn clarification to at most five papers, and verifies every recommendation server-side against an exact NFKC-normalized substring from the retrieved title or abstract—paired with a survey-anchored citation Field Guide and local-only private notes stripped before model calls.
+            </p>
+          </article>
+
+          <article class="project">
+            <h3 class="project-title">
+              MentorOS <span class="project-subtitle">— Long-Memory Multi-Agent Dialogue Prototype &amp; Offline Eval Harness</span>
+            </h3>
+            <p class="project-meta">
+              <span class="project-links">
+                <a href="https://github.com/Simon-byte-png/MentorOS" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="project-stack">TypeScript Monorepo (Next.js, Turborepo, Supabase) · MIT License</span>
+            </p>
+            <p class="project-desc">
+              A modular TypeScript research monorepo (<code>packages/agents</code>, <code>packages/ai</code>, <code>packages/db</code>, <code>packages/evals</code>) implementing a mock-first multi-agent council pipeline—covering agent selection policies, memory extraction and retrieval, council orchestration, and a dialogue director. Ships with a deterministic, fixture-based offline evaluation suite (<code>pnpm eval</code>) checking tone, agent differentiation, memory recall and quality, safety, runtime bounds, and UI consistency without live API keys.
+            </p>
+          </article>
+
+          <article class="project">
+            <h3 class="project-title">
+              Hush <span class="project-subtitle">— Always-On Adaptive Rest Agent (AdventureX 2026, 2nd Prize)</span>
+            </h3>
+            <p class="project-meta">
+              <span class="project-links">
+                <a href="https://github.com/JenniferJiZhou/rest" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="project-stack">TypeScript (Fastify 5), SwiftUI (iOS / macOS)</span>
+            </p>
+            <p class="project-desc">
+              Co-developed an always-on ambient agent across iOS and macOS (2nd Prize, Blue Box Track, AdventureX 2026) connecting background activity rhythm sensing, incremental message handoff (summaries and editable drafts), and adaptive rest routines. Built the macOS backend services and working demo (Fastify/TypeScript backend with OpenAPI contracts and replaceable provider routing), reaching 100+ users.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="misc" aria-labelledby="misc-title">
+      <div class="section-label">
+        <h2 id="misc-title">Misc</h2>
+      </div>
+      <div class="section-body">
+        <ul class="misc-list">
+          <li>
+            <strong>Photography</strong>: I enjoy street, architectural, and coastal photography; a small archive lives on my <a href="./personal.html">personal page</a>.
+          </li>
+          <li>
+            <strong>Podcast</strong>: Founded and hosted <em>Qiushi 56 Hz</em> (<a href="https://www.xiaoyuzhoufm.com/podcast/6927130f75778f64d5cae9cc" target="_blank" rel="noopener noreferrer">Xiaoyuzhou</a>), a Zhejiang University campus podcast (5 long-form episodes) interviewing faculty and alumni across AI, cybersecurity, energy, and psychology.
+          </li>
+          <li>
+            <strong>Reading &amp; Running</strong>: Outside research, I read widely across science, history, and essays, and keep a steady running habit.
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="page footer-inner">
-      <h2>Contact</h2>
-      <a href="mailto:369852zxy@gmail.com">369852zxy@gmail.com</a>
+  <footer class="site-footer wrap">
+    <div class="footer-identity">
+      <span class="footer-name">Xingyu Zhu</span>
+      <a class="footer-email" href="mailto:369852zxy@gmail.com">369852zxy@gmail.com</a>
+    </div>
+    <div class="footer-meta">
+      <span>© 2026</span>
+      <a class="to-top" href="#about">Back to top ↑</a>
     </div>
   </footer>
 </body>
